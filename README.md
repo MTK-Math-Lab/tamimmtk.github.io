@@ -8,7 +8,7 @@ Personal website for GitHub Pages. It is a single `index.html` page, plus `cv.pd
 2. Unzip the download first. In the new repository, click **Add file > Upload files**. Drag in `index.html`, `cv.pdf`, `photo.jpg`, `README.md` and the whole `certificates` folder, then click **Commit changes**. Keep the folder name, because the page links to `certificates/...`.
 3. Go to **Settings > Pages**. Under "Build and deployment", set Source to **Deploy from a branch**, choose the **main** branch and the **/ (root)** folder, then click **Save**.
 4. Wait a minute or two, then open `https://YOUR-USERNAME.github.io`.
-
+       
 ## Common edits
 
 - **New paper:** in `index.html`, find `const pubs=[` and copy one `{t:..., a:..., v:..., s:..., ok:...}` entry. Set `ok:true` for accepted papers and `ok:false` for papers under review.
