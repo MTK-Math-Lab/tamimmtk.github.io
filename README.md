@@ -18,3 +18,4 @@ Personal website for GitHub Pages. It is a single `index.html` page, plus `cv.pd
 - **Updated CV:** upload a new file named `cv.pdf` so it replaces the old one.
 - **Google Scholar, LinkedIn or GitHub links:** search for `Add more links here` near the bottom of `index.html`, remove the `<!--` and `-->` around the example buttons, and put your real URLs in.
 - **Vegetation simulation:** the hero animation is a Klausmeier-type model running in the browser. Its parameters are on the line that starts with `const W=cv.width`.
+                                      .
